@@ -1,0 +1,60 @@
+
+.foto-perfil {
+      border-radius: 100%;
+      max-width: 180px;
+      border: 3px solid #ff7043;
+      box-shadow: 0 4px 16px rgba(255, 87, 34, 0.15);
+      background: #fff3e0;
+}
+
+body {
+      background: linear-gradient(135deg, #ff7043 0%, #d10f0f 100%);
+      min-height: 100vh;
+      margin: 0;
+      font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.card {
+      border-radius: 16px;
+      border: 2px solid #ff7043;
+      box-shadow: 0 2px 12px rgba(209, 15, 15, 0.10);
+      background: #fff5f0;
+}
+
+.card-header {
+      background: linear-gradient(90deg, #ff7043 0%, #d10f0f 100%);
+      color: #fff;
+      font-weight: 600;
+      font-size: 1.1rem;
+      border-radius: 16px 16px 0 0;
+      letter-spacing: 1px;
+}
+
+.list-group-item {
+      background: transparent;
+      border: none;
+      color: #d10f0f;
+      font-size: 1rem;
+}
+
+.alert-secondary {
+      background: #ff7043;
+      color: #fff;
+      border: none;
+      font-size: 1.08rem;
+      font-weight: 500;
+      letter-spacing: 0.5px;
+      box-shadow: 0 2px 8px rgba(209, 15, 15, 0.08);
+}
+
+@media (max-width: 768px) {
+      .foto-perfil {
+            max-width: 120px;
+      }
+      .card {
+            margin-bottom: 1.5rem;
+      }
+      .container {
+            padding: 0 0.5rem;
+      }
+}
